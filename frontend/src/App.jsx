@@ -49,7 +49,9 @@ export default function App() {
         <button disabled={cargando || guardando || !titulo.trim()}>Agregar</button>
       </form>
       <p role="status">{estado}</p>
-      <ul>{tareas.map((t) => <li key={t.id}>{t.titulo}</li>)}</ul>
+
+<p>Total de tareas: {tareas.length}</p>
+<ul>{tareas.map((t) => <li key={t.id}>{t.titulo}</li>)}</ul>
     </main>
   );
 }
